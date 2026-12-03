@@ -24,6 +24,3 @@ ENV/
 Thumbs.db
 
 # Redundant checkpoint, backup, and draft folders
-backup_pre_redesign/
-checkpoint_stage*/
-drafts/
